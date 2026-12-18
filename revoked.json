@@ -1,9 +1,12 @@
 {
-  "issued" : 1797606552,
+  "issued" : 1797606588,
   "revoked" : [
-
+    {
+      "id" : "jLaOHixWDZfT",
+      "message" : "The beta has ended. Thanks for testing!"
+    }
   ],
-  "seq" : 1,
-  "sig" : "5vhTkWjW1Niwy9cRRzpYZEnSEnAxNpEPLR3JzTVN6pazbOi8YSnHIn2PlVpzC3bjQZ8w6T7KxjR7ZUDqDgqYAA",
+  "seq" : 2,
+  "sig" : "JGlnNhyil-87GTF7eZFpqAO5wBYj2W4GUFPAwSgtwm1DwW_ByD7K0OLZu5IIUUWbUBEvK-zHZ0bEp-nikNxtDg",
   "v" : 1
 }
